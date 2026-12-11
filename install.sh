@@ -133,6 +133,10 @@ ss2022_key(){
 }
 
 # 默认沿用已有密码（重装/升级不导致下游程序断连）；传 ROTATE=1 才强制轮换
+PANEL_PASS="${PANEL_PASS:-}"
+SOCKS5_PASS="${SOCKS5_PASS:-}"
+SS_PASS="${SS_PASS:-}"
+SS2022_PASS="${SS2022_PASS:-}"
 OLD_ENV_FILE="$INSTALL_DIR/vpngate.env"
 OLD_CRED_FILE="$INSTALL_DIR/vpngate_credentials.json"
 REUSED_PASS=0
